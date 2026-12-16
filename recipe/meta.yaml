@@ -3,7 +3,7 @@
 
 package:
   name: r-ottr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ebccd42a5a69f960621c74f357234568cb666a1106e190fbce320d9ab7d2d58a
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
